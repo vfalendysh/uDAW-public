@@ -2,6 +2,8 @@
 
 **Windows x64 · Public Beta 1 · 0.7.50**
 
+[![Windows beta download count](https://img.shields.io/github/downloads/vfalendysh/uDAW-public/v0.7.50/uDAW-0.7.50-Windows-x64.zip?label=Windows%20downloads&color=16836d)](https://github.com/vfalendysh/uDAW-public/releases/tag/v0.7.50)
+
 Record a guitar, build a backing part in the piano roll and mix both in the same project. uDAW includes a fretboard, a tuner, a looper and 59 VST3 plug-ins.
 
 [**Download for Windows**](https://github.com/vfalendysh/uDAW-public/releases/tag/v0.7.50) · [**First recording**](docs/getting-started.md) · [**Browse plug-ins**](docs/plugins/README.md) · [**Report a problem**](https://github.com/vfalendysh/uDAW-public/issues/new)
