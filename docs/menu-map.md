@@ -1,0 +1,507 @@
+# Menu map
+
+This page lists the menu bar as it is built in [`Source/Daw/DawMenuLayout.h`](https://github.com/vfalendysh/uDAW-public/blob/v0.7.50/Source/Daw/DawMenuLayout.h). Labels are shown without their access-key marks. Submenus are in **bold**, and `---` marks a separator. Several commands also appear in the track context menu, clip menu and command palette.
+
+## Menu tree
+
+- **File**
+  - New...
+  - New from template...
+  - Open...
+  - Start hub...
+  - **Open recent**
+    - Recent projects (generated, missing files disabled)
+    - ---
+    - Project browser...
+    - Recover autosave...
+  - Open without plug-ins...
+  - ---
+  - Save
+  - Save as...
+  - Save as template...
+  - Save a portable copy...
+  - ---
+  - **Import**
+    - Audio...
+    - MIDI...
+    - DAWproject...
+    - AAF...
+    - OpenTimelineIO...
+    - Ardour session...
+    - Selected tracks from uDAW project...
+  - **Export**
+    - Mix...
+    - WAV stems...
+    - MIDI...
+    - DAWproject...
+    - AAF...
+    - OpenTimelineIO...
+    - Ardour session...
+    - ---
+    - Render queue...
+    - Render selected paths...
+  - ---
+  - Project settings...
+  - Set up workspace and audio devices...
+  - Choose workspace folder...
+  - ---
+  - Exit
+- **Edit**
+  - Undo
+  - Redo
+  - ---
+  - Cut
+  - Copy
+  - Paste
+  - Duplicate
+  - Delete
+  - Select all
+  - Select all clips on track
+  - ---
+  - Split at playhead
+  - Mute / unmute clips
+  - ---
+  - **Tools**
+    - Select tool
+    - Range tool
+    - Slip tool
+    - Roll trim tool
+    - Stretch edge tool
+    - Move crossfade tool
+    - Clip gain envelope tool
+  - ---
+  - **Audio edits**
+    - Clip overrides...
+    - Rename clip...
+    - Copy clip properties
+    - Paste clip properties
+    - ---
+    - **Timing and tempo**
+      - Clip timing...
+      - Repeat clip...
+      - Audio loop...
+      - Remove audio loop
+      - Bake audio loop
+      - Follow tempo...
+      - Use original loop speed
+      - ---
+      - Time stretch...
+      - Warp markers...
+      - Quantize audio...
+      - Tempo from performance...
+      - Align audio takes...
+      - Quantize linked tracks...
+      - Snap to zero crossings
+      - Match groove...
+    - **Sync point**
+      - Set sync point at playhead
+      - Clear sync point
+      - Move sync point to playhead
+    - **Attach to**
+      - Previous clip on this track
+      - End of track above
+      - Attach to start
+    - **Pitch**
+      - Transpose audio...
+      - Pitch correction...
+      - Pitch detail...
+      - Edit note pitch...
+    - **Cleanup and repair**
+      - Remove silence...
+      - Slice at transients...
+      - Repair waveform in range
+      - Spectral repair...
+      - Restore original clip audio
+      - Recording cleanup...
+      - Separate stems...
+    - ---
+    - Open waveform editor...
+    - Apply effects to selection...
+    - Normalize clip peaks...
+    - Clip processing history...
+    - Preview reversed audio
+    - Reverse audio
+    - Reverse reverb...
+    - Replace audio...
+    - Layer or replace sample...
+    - ---
+    - Heal split
+    - Join clips
+    - Consolidate clips
+    - Pack compound clip
+    - Unpack compound clip
+    - ---
+    - **Convert**
+      - Audio to MIDI...
+      - Track to MIDI...
+      - Guitar tabs
+      - Music score
+      - Send to sampler
+      - Detect chords from audio...
+  - **Clip edit lock**
+    - Unlocked
+    - Lock position
+    - Lock editing
+  - MIDI event list...
+  - **Timeline edits**
+    - Copy time
+    - Cut time
+    - Insert gap
+    - Remove time
+    - Duplicate time
+    - Paste time at playhead
+    - ---
+    - Save reusable section...
+    - Insert reusable section...
+  - **Edit range**
+    - Cut range
+    - Move range to playhead
+    - Trim clips to range
+    - Silence range
+    - ---
+    - Bounce dry range to new track
+    - ---
+    - Clear edit range
+  - **Markers and range**
+    - Add marker at playhead...
+    - Name range as song section...
+    - Jump to marker or section...
+    - ---
+    - Clear ruler range
+  - **Nudge clips**
+    - Nudge left
+    - Nudge right
+    - ---
+    - 1 sample
+    - 1 ms
+    - 10 ms
+    - 100 ms
+  - **Fades and crossfades**
+    - Automatic crossfade
+    - Crossfade overlap
+    - Batch fades...
+    - Comp transition...
+  - **Clip grouping**
+    - Group clips
+    - Ungroup clips
+    - Suspend clip groups
+    - Automation follows clips
+  - **Ripple editing**
+    - Off
+    - Edited track
+    - All tracks
+  - ---
+  - MIDI control...
+  - Settings...
+  - Manage plug-ins...
+- **Track**
+  - **Add track**
+    - Audio track
+    - Instrument track
+    - Drums
+    - Synth track
+    - Modular synth track
+    - Group bus
+  - ---
+  - Track settings...
+  - VCA groups...
+  - Pin tracks
+  - Linked editing...
+  - Rename track
+  - Track color...
+  - ---
+  - Copy track
+  - Cut tracks
+  - Paste tracks before selection
+  - Paste tracks after selection
+  - Duplicate track
+  - Duplicate settings only
+  - ---
+  - **Track controls**
+    - Mute
+    - Solo
+    - Record arm
+    - Input monitoring
+  - **Instrument**
+    - Select instrument
+    - Edit instrument
+  - **Edit lock**
+    - Unlocked
+    - Lock position
+    - Lock editing
+  - **Select**
+    - Select previous track
+    - Select next track
+    - ---
+    - Select all visible tracks
+    - Select all visible instrument tracks
+  - Move track up
+  - Move track down
+  - Move tracks...
+  - New track folder...
+  - Hide selected tracks
+  - ---
+  - **Patches**
+    - Track patches...
+    - Save patch...
+    - ---
+    - Copy track patch
+    - Paste track patch
+  - **Sound tools**
+    - Patch macros...
+    - Sampler...
+    - Drum pads...
+    - Legacy guitar rig...
+  - **MIDI tools**
+    - Open piano roll
+    - Open drum editor
+    - Auto drummer...
+    - Auto bass...
+    - Auto piano...
+    - MIDI randomizer...
+    - Clean up MIDI...
+    - Automate instrument parameters...
+  - **Automation**
+    - Host macros...
+    - Host modulation...
+    - ---
+    - **Add lane**
+      - Pre-FX gain
+      - Pre-FX pan / balance
+      - Pre-FX tone
+      - Pre-FX reverb
+      - Pre-FX compression
+      - ---
+      - Post-FX gain
+      - Post-FX pan / balance
+      - Post-FX tone
+      - Post-FX reverb
+      - Post-FX compression
+      - ---
+      - Mixer gain
+      - Mixer pan / balance
+      - Mixer tone
+      - Mixer reverb
+      - Mixer compression
+    - **Show lane**
+      - Pre-FX gain
+      - Pre-FX pan / balance
+      - Pre-FX tone
+      - Pre-FX reverb
+      - Pre-FX compression
+      - ---
+      - Post-FX gain
+      - Post-FX pan / balance
+      - Post-FX tone
+      - Post-FX reverb
+      - Post-FX compression
+      - ---
+      - Mixer gain
+      - Mixer pan / balance
+      - Mixer tone
+      - Mixer reverb
+      - Mixer compression
+    - **Hide lane**
+      - Pre-FX gain
+      - Pre-FX pan / balance
+      - Pre-FX tone
+      - Pre-FX reverb
+      - Pre-FX compression
+      - ---
+      - Post-FX gain
+      - Post-FX pan / balance
+      - Post-FX tone
+      - Post-FX reverb
+      - Post-FX compression
+      - ---
+      - Mixer gain
+      - Mixer pan / balance
+      - Mixer tone
+      - Mixer reverb
+      - Mixer compression
+    - **Delete lane**
+      - Pre-FX gain
+      - Pre-FX pan / balance
+      - Pre-FX tone
+      - Pre-FX reverb
+      - Pre-FX compression
+      - ---
+      - Post-FX gain
+      - Post-FX pan / balance
+      - Post-FX tone
+      - Post-FX reverb
+      - Post-FX compression
+      - ---
+      - Mixer gain
+      - Mixer pan / balance
+      - Mixer tone
+      - Mixer reverb
+      - Mixer compression
+    - ---
+    - Show lanes on this track
+    - Hide lanes on this track
+  - **Track size**
+    - Super compact
+    - Compact
+    - Standard
+    - Expanded
+  - ---
+  - **Takes and comps**
+    - Show take lanes
+    - Manage takes...
+    - Track alternatives...
+    - Linked comp versions...
+    - ---
+    - Audition take
+    - Audition the source take
+    - Use whole take
+    - Use take in ruler range
+    - **Copy comp to new track**
+      - Whole comp
+      - Comp in ruler range
+    - Flatten comp...
+  - ---
+  - **Bounce to audio**
+    - Mute source track
+    - Keep source audible
+  - **Split stereo to mono**
+    - Keep original muted
+    - Replace original
+  - Freeze / unfreeze track
+  - Merge tracks...
+  - Append audio...
+  - Follow section transposition
+  - Rhythm loops...
+  - **Auto score**
+    - Add auto score
+    - Show auto score
+    - ---
+    - Remove auto score
+  - **Export track**
+    - WAV...
+    - MIDI...
+  - ---
+  - Delete track
+- **Transport**
+  - Play / pause
+  - Stop
+  - Back one bar
+  - Forward one bar
+  - ---
+  - Record ready...
+  - Record / end take
+  - Retry take
+  - Capture recent audio
+  - Capture recent MIDI
+  - Low-latency monitoring
+  - Low-latency settings...
+  - Live looper / keep layers
+  - Record fader moves
+  - Touch write device automation
+  - ---
+  - Loop ruler range
+  - Punch in
+- **Tools**
+  - AI commands
+  - Refine mix with AI
+  - ---
+  - Reference track comparison...
+  - Guitar harmony
+  - Song sections...
+  - **Performance tools**
+    - Auto looper...
+    - Song section launcher...
+    - Per-track clip launcher...
+    - Tuner
+- **View**
+  - Command palette...
+  - ---
+  - Zoom in
+  - Zoom out
+  - Follow playhead
+  - **Workspace**
+    - Record
+    - Edit
+    - Mix
+    - Instruments
+    - ---
+    - Saved editing views...
+  - **All automation lanes**
+    - Show all automation lanes
+    - Hide all automation lanes
+    - Compact all automation lanes
+    - Expand all automation lanes
+  - **All track sizes**
+    - Super compact
+    - Compact
+    - Standard
+    - Expanded
+  - Show all tracks
+  - Track navigator and song minimap
+  - Small track icons
+  - **Timeline**
+    - Song overview
+    - Chord track
+    - Override track
+    - ---
+    - Show time beside bar numbers
+    - Show grid lines over tracks
+  - **Track views**
+    - Track analysis
+    - Effects rack
+    - Device dock
+  - ---
+  - Mixer
+  - Mixing console
+  - Level meters
+  - Show time bar under controls
+  - Plug-in and preset library...
+  - Virtual keyboard
+  - **Routing and monitoring**
+    - Signal path
+    - Routing matrix...
+    - Monitor and cue mixes...
+    - Output control...
+    - Hardware insert...
+  - ---
+  - Project history
+  - ---
+  - Full screen
+- **Help**
+  - User guide...
+  - Keyboard shortcuts...
+  - Release notes...
+  - ---
+  - Software updates... (Windows)
+  - ---
+  - About uDAW...
+
+## Context menus and command coverage
+
+The shared builder in [ContextMenu.h](https://github.com/vfalendysh/uDAW-public/blob/v0.7.50/Source/Daw/ContextMenu.h) joins nonempty sections in this order. Late additions go to their section before the menu opens. Selections and disabled states survive composition.
+
+1. Primary action for the owner, such as opening a piano roll or hiding an analysis lane.
+2. Cut, Copy, Paste and Duplicate when applicable.
+3. Tools for the selected object.
+4. Properties, organization and export.
+5. Secondary visibility or close actions.
+6. A separated destructive group. Put deletion of the owner last.
+
+Keep controls with their owner. Open the same menu with Shift+F10 or the Windows Menu key when an eligible target has focus. Native text editing and assigned shortcuts take precedence. A right-click should not discard a point. Use Escape to cancel.
+
+| Location | Context and availability |
+|---|---|
+| Track header and Mixer strip | An unselected track becomes the target. Batch operations keep a selected set. A single-owner operation uses the clicked member. Inputs and instruments depend on the track type. |
+| Master | Master settings, analysis, mute, automation for gain and balance, routing and color. No Delete track. |
+| Empty track or Mixer area | Creation and global layout. Project-wide automation also lives in View. |
+| Folder | Expand or collapse, select members and change size before rename and removal. |
+| Audio, MIDI and mixed clips | Only applicable tools appear. Clipboard commands keep their relative order. Delete appears last. |
+| Piano roll | Note operations apply to notes. Clean up MIDI track opens the existing cleanup tool for the selected owner. Drum kits, locked tracks and frozen tracks are excluded. |
+| Automation | Right-click an arrangement track or Master and choose Automation → Find automation lane... to search available lanes by name. The picker includes missing and hidden lanes and ranks recent choices first. Plug-in results include the device and slot. Global layout actions belong to View. |
+| Ruler and chord track | The cursor position, marker and named range determine available actions. Removal follows editing. |
+| Insert | Edit, bypass and available processing actions precede ordering and removal. |
+| Pickers | Keep naturally ordered values and check the active choice. A list of values does not require a clipboard group. |
+
+On the Windows menu bar, Track settings changes to Master settings when Master is selected. Open piano roll changes to Close piano roll and Pin tracks changes to Unpin tracks as those states change. The palette also accepts “transcribe track” for Track to MIDI. Use Edit → Audio edits → Convert for the clip and track conversions. From a track header use Audio edits → Track to MIDI.
+
+Choose **Guitar tabs** for six strings or **Music score** for staff notation beneath the track. These independent, read-only lanes can appear together. A check mark means the lane is open. From a track header or Mixer strip, use **Audio edits** for audio or **MIDI tools** for pitched MIDI. Right-click an audio clip and open **Audio edits**, or right-click a pitched MIDI pattern and look below **Open piano roll**. Each lane follows the entire clicked track, even when several clips are selected. Search the command palette for **staff** to find Music score. The command palette also accepts “tablature”.

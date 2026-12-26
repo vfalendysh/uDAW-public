@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="background" x2="0.8" y2="1">
+      <stop stop-color="#182936"/>
+      <stop offset="1" stop-color="#111721"/>
+    </linearGradient>
+    <linearGradient id="boa" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#239c80"/>
+      <stop offset=".63" stop-color="#59d69e"/>
+      <stop offset="1" stop-color="#b9ed99"/>
+    </linearGradient>
+    <path id="coil" d="M165 216C195 218 216 201 218 175C221 151 204 132 175 125C151 119 122 125 92 131C63 137 40 123 39 100C37 78 55 64 84 65C116 65 141 91 168 86C184 83 190 70 193 57"/>
+    <path id="front" d="M92 131C122 125 151 119 175 125"/>
+    <path id="clef" d="M139 32C119 30 106 62 110 84C115 111 135 157 138 185C141 205 132 222 116 221C101 220 92 209 98 198M110 84C132 67 149 50 139 32M110 84C95 99 70 114 69 138C68 164 90 182 116 178C138 175 152 159 149 142C146 125 130 117 115 126C105 132 103 147 114 154"/>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="49" fill="url(#background)" stroke="#344b55" stroke-width="4"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#coil" stroke="#101c24" stroke-width="29"/>
+    <use href="#coil" stroke="url(#boa)" stroke-width="21"/>
+    <path d="M164 216C156 214 149 212 143 206C153 207 161 209 169 208Z" fill="#39ad89"/>
+    <use href="#clef" stroke="#12202a" stroke-width="24"/>
+    <use href="#clef" stroke="#fcf5da" stroke-width="15"/>
+    <use href="#front" stroke="#13222b" stroke-width="28"/>
+    <use href="#front" stroke="url(#boa)" stroke-width="20"/>
+  </g>
+  <path d="M180 65C179 56 187 44 198 40C207 37 216 39 224 43C231 46 233 52 228 56C218 66 208 71 191 73C185 73 181 70 180 65Z" fill="#9be59e" stroke="#182b30" stroke-width="3"/>
+  <circle cx="214" cy="48.5" r="4.5" fill="#15282c"/>
+  <circle cx="215" cy="47.5" r="1.2" fill="#f5f5d5"/>
+  <path d="M217 57Q224 55 229 52" fill="none" stroke="#37675b" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M48 91L53 85L57 91L52 97ZM153 121L160 115L167 121L161 127ZM208 159L215 155L219 162L212 167Z" fill="#1c795f" opacity=".65"/>
+</svg>

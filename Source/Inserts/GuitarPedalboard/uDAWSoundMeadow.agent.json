@@ -1,0 +1,6 @@
+{
+  "name": "uDAW Sound Meadow Pedalboard",
+  "description": "A guitar and bass pedalboard with stereo processing, 117 pedal types and factory patches. Patches can include drive, modulation, delay, reverb, gates and utility routing.",
+  "controls": "A factory patch configures pedal order, bypass and effect settings as a unit. Tempo sync follows the project. The board also has scenes and expression assignments.",
+  "use": "Place gain, gates and pitch effects before the amp when appropriate. For spacious clean guitar, start with gentle modulation and leave room for repeats and reverb. Choose a factory patch whose actual pedal list fits the request, then add an amp or cabinet stage as needed."
+}

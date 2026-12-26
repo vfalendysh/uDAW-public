@@ -1,0 +1,17 @@
+get_filename_component(folder "${HOST}" DIRECTORY)
+# Keep an open preview and any unsaved edits intact. Use the next available
+# name if Windows has locked the previous copy.
+foreach(index RANGE 1 8)
+    set(name "uDAW-Preview")
+    if(index GREATER 1)
+        string(APPEND name "-${index}")
+    endif()
+    set(destination "${folder}/${name}.exe")
+    file(COPY_FILE "${HOST}" "${destination}" ONLY_IF_DIFFERENT RESULT result)
+    if(result STREQUAL "0")
+        file(COPY_FILE "${STAMP}.txt" "${folder}/${name}.txt" ONLY_IF_DIFFERENT)
+        message(STATUS "Open ${destination}")
+        return()
+    endif()
+endforeach()
+message(FATAL_ERROR "Cannot write a preview beside ${HOST} (${result})")

@@ -1,0 +1,39 @@
+Nox_Sound recorded the stereo surf near Vik, Iceland.
+Ambiance_Sea_Strong_Vik_Big_Waves_Loop_Stereo.wav | https://freesound.org/people/Nox_Sound/sounds/690205/
+CC0 1.0 Universal | https://creativecommons.org/publicdomain/zero/1.0/
+
+Alexander Grebenkov recorded the stereo sound at Reynisfjara beach.
+Windy day at Reynisfjara beach in Iceland | https://commons.wikimedia.org/wiki/File:Windy_day_at_Reynisfjara_beach_in_Iceland.webm
+Author | https://commons.wikimedia.org/wiki/User:Grebenkov
+CC BY 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+
+uDAW used the public Freesound preview for the Vik surf and extracted the wind audio from the Reynisfjara video. Both were trimmed, filtered, level-matched, resampled to 24 kHz and crossfaded for stereo looping.
+
+Additional field-scene recordings
+
+Falls57 - Nox_Sound - CC0 1.0 (22.0 s) | https://freesound.org/people/Nox_Sound/sounds/690224/
+Ambiance Waterfall Big Skogafoss Loop Stereo
+
+Falls58 - Nox_Sound - CC0 1.0 (26.0 s) | https://freesound.org/people/Nox_Sound/sounds/690221/
+Ambiance Waterfall Big Seljalandsfoss Loop Stereo
+
+Falls59 - askeseverin - CC0 1.0 (50.0 s) | https://freesound.org/people/askeseverin/sounds/376202/
+River in Icelandic nature (ambience, 5 minutes)
+
+Drops60 - rucisko - CC0 1.0 (23.0 s) | https://freesound.org/people/rucisko/sounds/343741/
+cave 02
+
+Surf61 - Nox_Sound - CC0 1.0 (26.0 s) | https://freesound.org/people/Nox_Sound/sounds/690202/
+Ambiance Sea Strong Kirkjufjara Far Loop Stereo 01
+
+Wind63 - bashrambali - CC0 1.0 (46.0 s) | https://freesound.org/people/bashrambali/sounds/448196/
+Wind and rain in Iceland 48Khz Ms
+
+Surf64 - rucisko - CC0 1.0 (49.0 s) | https://freesound.org/people/rucisko/sounds/342451/
+ocean waves 02
+
+Drops65 - rucisko - CC0 1.0 (37.0 s) | https://freesound.org/people/rucisko/sounds/342446/
+buoy hits
+
+CC0 1.0 Universal | https://creativecommons.org/publicdomain/zero/1.0/
+uDAW edited these excerpts from the originals or publicly available Freesound previews. Edits include trimming, EQ, level matching, resampling, fades or loop crossfades, and stereo IMA ADPCM encoding. Voices are mixed as indistinct ambience. Credits identify the recording makers and imply no endorsement.

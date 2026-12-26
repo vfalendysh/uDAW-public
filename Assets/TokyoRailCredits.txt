@@ -1,0 +1,177 @@
+Cassiopeia sweet released these three Japanese rail recordings into the public domain.
+Rail Joint sound OER HiSE | https://commons.wikimedia.org/wiki/File:Rail_Joint_sound_OER_HiSE.ogg
+Rail Joint sound OER VSE | https://commons.wikimedia.org/wiki/File:Rail_Joint_sound_OER_VSE.ogg
+OER 10000 sound | https://commons.wikimedia.org/wiki/File:OER_10000_sound.ogg
+
+Spaceaero2 recorded the high-speed rolling audio aboard the Hikari Rail Star.
+Hikari 374 Rail Star | https://commons.wikimedia.org/wiki/File:JR_west_700series_hikari_374_railstar_727-7109_kokura.ogg
+CC BY 3.0 Unported | https://creativecommons.org/licenses/by/3.0/
+
+uDAW cropped, filtered, level-matched, and resampled the train recordings. The rolling segments were crossfaded into 24 kHz mono loops.
+
+manuke recorded the passing traffic, footsteps, and voices in Hiroo, Tokyo.
+Tokyo - Hiroo street | https://freesound.org/people/manuke/sounds/315898/
+CC0 1.0 Universal | https://creativecommons.org/publicdomain/zero/1.0/
+
+uDAW cropped seconds 30-56 of the public preview, high-pass filtered at 65 Hz, resampled to 24 kHz stereo PCM, level-matched, and crossfaded it into a 24-second loop.
+
+Heigh-hoo recorded the footsteps and voices at Shibuya Crossing, Tokyo.
+Shibuya Crossing | https://freesound.org/people/Heigh-hoo/sounds/31791/
+CC0 1.0 Universal | https://creativecommons.org/publicdomain/zero/1.0/
+
+uDAW cropped seconds 10-42 of the public preview, filtered and level-matched the stereo recording, resampled it to 24 kHz, and crossfaded a 30-second loop.
+
+Olivier du Japon recorded a crossroads in Utsunomiya, Japan and released it under CC0. uDAW extracted the two pedestrian signal calls from the stereo field recording, then trimmed, band-pass filtered, faded, level-matched, and resampled them to 24 kHz.
+Crossroads in Japan | https://bigsoundbank.com/crossroads-in-japan-s0910.html
+
+Additional field-scene recordings
+
+Rail1 - RutgerMuller - CC0 1.0 (42.0 s) | https://freesound.org/people/RutgerMuller/sounds/364894/
+Station Footsteps Train
+
+Rail2 - RutgerMuller - CC0 1.0 (48.0 s) | https://freesound.org/people/RutgerMuller/sounds/364875/
+Train Station Platform Train Departing Into Tunnel
+
+Rail3 - RutgerMuller - CC0 1.0 (28.0 s) | https://freesound.org/people/RutgerMuller/sounds/364863/
+Train Engine Doors Annoucement
+
+Rail4 - RutgerMuller - CC0 1.0 (6.5 s) | https://freesound.org/people/RutgerMuller/sounds/364866/
+Train Departing Engine
+
+Rail5 - RutgerMuller - CC0 1.0 (50.0 s) | https://freesound.org/people/RutgerMuller/sounds/364827/
+Ueno Train Station Engines Announcements Coughing Sneezing
+
+Rail6 - RutgerMuller - CC0 1.0 (48.0 s) | https://freesound.org/people/RutgerMuller/sounds/364814/
+Matsudo Station Train to Kita-Kashiwa Annoucements Engines Footsteps Beeps
+
+Rail7 - RutgerMuller - CC0 1.0 (49.0 s) | https://freesound.org/people/RutgerMuller/sounds/364854/
+Kashiwa to Matsudo Waiting Idle Annoucements
+
+Rail8 - RutgerMuller - CC0 1.0 (42.0 s) | https://freesound.org/people/RutgerMuller/sounds/361864/
+Kashiwa Station Platform Train Annoucements Birds Footsteps 24bit 96KHz
+
+Rail9 - RutgerMuller - CC0 1.0 (48.0 s) | https://freesound.org/people/RutgerMuller/sounds/364861/
+Train Station Announcements Walking Traffic Cars Motorcycle
+
+Rail10 - Heigh-hoo - CC0 1.0 (50.0 s) | https://freesound.org/people/Heigh-hoo/sounds/88409/
+chichibu
+
+Rail11 - Heigh-hoo - CC0 1.0 (43.0 s) | https://freesound.org/people/Heigh-hoo/sounds/29657/
+ueno stationf
+
+Rail12 - Heigh-hoo - CC0 1.0 (52.0 s) | https://freesound.org/people/Heigh-hoo/sounds/31793/
+metro aoyama
+
+Rail13 - Heigh-hoo - CC0 1.0 (62.0 s) | https://freesound.org/people/Heigh-hoo/sounds/17209/
+train comes to halt
+
+Rail14 - Heigh-hoo - CC0 1.0 (20.0 s) | https://freesound.org/people/Heigh-hoo/sounds/17204/
+bound for osaka
+
+Rail15 - Heigh-hoo - CC0 1.0 (20.0 s) | https://freesound.org/people/Heigh-hoo/sounds/17205/
+bound for tokyo
+
+Rail16 - Heigh-hoo - CC0 1.0 (22.0 s) | https://freesound.org/people/Heigh-hoo/sounds/17206/
+from a distance
+
+Rail17 - Heigh-hoo - CC0 1.0 (30.0 s) | https://freesound.org/people/Heigh-hoo/sounds/17207/
+let last man get on
+
+Rail18 - Heigh-hoo - CC0 1.0 (22.0 s) | https://freesound.org/people/Heigh-hoo/sounds/17208/
+path next to rail
+
+Rail19 - Heigh-hoo - CC0 1.0 (38.0 s) | https://freesound.org/people/Heigh-hoo/sounds/81209/
+slowly slipping in
+
+Rail20 - AlHGonzo - CC0 1.0 (9.8 s) | https://freesound.org/people/AlHGonzo/sounds/588243/
+Tokyo Subway
+
+Street21 - RutgerMuller - CC0 1.0 (53.0 s) | https://freesound.org/people/RutgerMuller/sounds/364899/
+Roppongi Traffic
+
+Street22 - RutgerMuller - CC0 1.0 (48.0 s) | https://freesound.org/people/RutgerMuller/sounds/364891/
+Otemachi Evening Street Walking Traffic Footsteps
+
+Street23 - RutgerMuller - CC0 1.0 (50.0 s) | https://freesound.org/people/RutgerMuller/sounds/364832/
+Uchibori-Dori Evening Street Traffic Cars Cough Idling Engine
+
+Street24 - RutgerMuller - CC0 1.0 (51.0 s) | https://freesound.org/people/RutgerMuller/sounds/364831/
+Uchibori-Dori Crossing Traffic Cars Trucks
+
+Street25 - RutgerMuller - CC0 1.0 (37.0 s) | https://freesound.org/people/RutgerMuller/sounds/364828/
+iidabashi Evening Walk Cars Motorcycle Motorbike
+
+Street26 - RutgerMuller - CC0 1.0 (38.0 s) | https://freesound.org/people/RutgerMuller/sounds/364826/
+Uchibori-Dori Evening Walk Traffic Engine 2
+
+Street27 - RutgerMuller - CC0 1.0 (52.0 s) | https://freesound.org/people/RutgerMuller/sounds/364825/
+Uchibori-Dori Evening Walk Traffic 1
+
+Street28 - RutgerMuller - CC0 1.0 (54.0 s) | https://freesound.org/people/RutgerMuller/sounds/364813/
+Edo-Dori Evening Walk Cars Motor Bridge Honk Screeching
+
+Street29 - RutgerMuller - CC0 1.0 (53.0 s) | https://freesound.org/people/RutgerMuller/sounds/364865/
+Street Cars Construction City Evening Night
+
+Street30 - markystar - CC0 1.0 (59.0 s) | https://freesound.org/people/markystar/sounds/42211/
+ShinNakanoAutumnNightScape120
+
+Street31 - markystar - CC0 1.0 (57.0 s) | https://freesound.org/people/markystar/sounds/44616/
+ShinNakanoOmekaidoLateNightNearIntersexion 4mics
+
+Street32 - Tasshi - CC0 1.0 (46.0 s) | https://freesound.org/people/Tasshi/sounds/244646/
+20140813crossroad near park
+
+Street33 - delfieldrecordings - CC0 1.0 (28.0 s) | https://freesound.org/people/delfieldrecordings/sounds/842032/
+Tokyo Steet at night
+
+Street34 - RutgerMuller - CC0 1.0 (32.0 s) | https://freesound.org/people/RutgerMuller/sounds/364901/
+Roppongi Crossing Screeches Chatter Traffic
+
+Street35 - markystar - CC0 1.0 (57.0 s) | https://freesound.org/people/markystar/sounds/42195/
+TokyoStreetAtNight 120
+
+Street36 - markystar - CC0 1.0 (55.0 s) | https://freesound.org/people/markystar/sounds/75248/
+nakano station kitaguchi mae 90stereo
+
+Street37 - RutgerMuller - CC0 1.0 (7.9 s) | https://freesound.org/people/RutgerMuller/sounds/364896/
+Shinjuku Walking Screeching Brake City
+
+Street38 - RutgerMuller - CC0 1.0 (23.0 s) | https://freesound.org/people/RutgerMuller/sounds/364897/
+Shinjuku Street Promoter Yelling City
+
+Street39 - takecha - CC0 1.0 (50.0 s) | https://freesound.org/people/takecha/sounds/679335/
+2023.03.18.22:07 Shinjuku
+
+Street40 - takecha - CC0 1.0 (28.0 s) | https://freesound.org/people/takecha/sounds/679332/
+2023.03.16.22:49 Shinjuku
+
+People41 - RutgerMuller - CC0 1.0 (12.2 s) | https://freesound.org/people/RutgerMuller/sounds/364902/
+Rolling Suitcase Crickets Footsteps
+
+People42 - RutgerMuller - CC0 1.0 (33.0 s) | https://freesound.org/people/RutgerMuller/sounds/364824/
+iidabashi Evening Walking Gravel Park
+
+People43 - RutgerMuller - CC0 1.0 (25.0 s) | https://freesound.org/people/RutgerMuller/sounds/364878/
+Train Station Footsteps and Noises 1
+
+People44 - Heigh-hoo - CC0 1.0 (42.0 s) | https://freesound.org/people/Heigh-hoo/sounds/31791/
+cross road shibuya
+
+People45 - manuke - CC0 1.0 (44.0 s) | https://freesound.org/people/manuke/sounds/315891/
+Tokyo Late night baseball practice.
+
+People46 - takecha - CC0 1.0 (26.0 s) | https://freesound.org/people/takecha/sounds/679334/
+2023.03.18.19:06 Shinjuku
+
+People47 - timothyd4y - CC0 1.0 (30.0 s) | https://freesound.org/people/timothyd4y/sounds/473792/
+Crowd Walking on Gravel Towards Temple
+
+People48 - jrussell_tm - CC0 1.0 (32.0 s) | https://freesound.org/people/jrussell_tm/sounds/789672/
+Ambient sound of shops in Japan
+
+Weather49 - ジダネ - Public domain (8.8 s) | https://commons.wikimedia.org/wiki/File:Rain.ogg
+Rain.ogg
+
+CC0 1.0 Universal | https://creativecommons.org/publicdomain/zero/1.0/
+uDAW edited these excerpts from the originals or publicly available Freesound previews. Edits include trimming, EQ, level matching, resampling, fades or loop crossfades, and stereo IMA ADPCM encoding. Voices are mixed as indistinct ambience. Credits identify the recording makers and imply no endorsement.

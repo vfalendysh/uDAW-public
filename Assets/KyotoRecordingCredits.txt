@@ -1,0 +1,46 @@
+Fg2 recorded the water harp at Taizo-in, the bamboo water feature at Shisen-do, and footsteps on the nightingale floor at Daikaku-ji in Kyoto. All three were dedicated to the public domain.
+Taizo-in water harp | https://commons.wikimedia.org/wiki/File:Suikinkutsu-LS100128.ogg
+Shisen-do bamboo | https://commons.wikimedia.org/wiki/File:Shishiodoshi-LS100103.ogg
+Daikaku-ji nightingale floor | https://commons.wikimedia.org/wiki/File:Kyoto_Daikakuji_Nightingale_Floor_SDR008.ogg
+
+Corpse Reviver recorded this Japanese Buddhist singing bowl and dedicated the recording to the public domain.
+Japanese Buddhist singing bowl | https://commons.wikimedia.org/wiki/File:Singing_bowl.ogv
+
+Joseph Sardin released the wind recording under CC0.
+Wind recording | https://commons.wikimedia.org/wiki/File:Joseph_SARDIN_-_Vent.ogg
+CC0 1.0 Universal | https://creativecommons.org/publicdomain/zero/1.0/
+
+Yukio Uemura and Munemasa Tokugawa of the National Institute for Japanese Language recorded this Kyoto dialect conversation in 1964.
+Kyoto dialect conversation | https://commons.wikimedia.org/wiki/File:Kyoto_women_conversation_in_1964.ogg
+CC BY 4.0 International | https://creativecommons.org/licenses/by/4.0/
+
+uDAW trimmed, filtered, level-matched, and resampled each recording to 24 kHz. Water and wind were crossfaded for looping. The bowl audio was extracted from video. The conversation was filtered and mixed as distant voices.
+
+Additional field-scene recordings
+
+Water50 - Fg2 - Public domain (25.0 s) | https://commons.wikimedia.org/wiki/File:Suikinkutsu-LS100112.ogg
+Suikinkutsu-LS100112.ogg
+
+Water51 - pflanigan - CC0 1.0 (20.0 s) | https://freesound.org/people/pflanigan/sounds/390287/
+060516 lake biwa
+
+Air52 - gaijinbuzz - CC0 1.0 (39.0 s) | https://freesound.org/people/gaijinbuzz/sounds/670520/
+Cicadas in Japanese Park 20210826 132934.m4a
+
+Air53 - ジダネ - Public domain (8.8 s) | https://commons.wikimedia.org/wiki/File:Rain.ogg
+Rain.ogg
+
+Birds54 - Fg2 - Public domain (41.0 s) | https://commons.wikimedia.org/wiki/File:SND_4458a.ogg
+SND 4458a.ogg
+
+Bell55 - nahmandub - CC0 1.0 (7.4 s) | https://freesound.org/people/nahmandub/sounds/131348/
+Bell at Daitokuji temple,kyoto
+
+Bell56 - RutgerMuller - CC0 1.0 (8.1 s) | https://freesound.org/people/RutgerMuller/sounds/368821/
+Kyoto Temple Donating Bell2
+
+Air62 - Yoyodaman234 - CC0 1.0 (46.0 s) | https://freesound.org/people/Yoyodaman234/sounds/335891/
+Bamboo Creaking in Wind
+
+CC0 1.0 Universal | https://creativecommons.org/publicdomain/zero/1.0/
+uDAW edited these excerpts from the originals or publicly available Freesound previews. Edits include trimming, EQ, level matching, resampling, fades or loop crossfades, and stereo IMA ADPCM encoding. Voices are mixed as indistinct ambience. Credits identify the recording makers and imply no endorsement.

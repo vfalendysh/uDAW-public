@@ -1,0 +1,27 @@
+set(udawGuideImages
+    docs/images/arm.png
+    docs/images/automation.png
+    docs/images/browser.png
+    docs/images/channels.png
+    docs/images/console.png
+    docs/images/export.png
+    docs/images/guitar.png
+    docs/images/new-project.png
+    docs/images/picker.png
+    docs/images/playback.png
+    docs/images/ready.png
+    docs/images/recording.png
+    docs/images/roll.png
+    docs/images/routing.png
+    docs/images/save.png
+    docs/images/score.png
+    docs/images/setup.png
+    docs/images/start-hub.png
+    docs/images/tabs.png
+    docs/images/track-input.png
+    docs/images/tuner.png
+    docs/images/ui.png
+    docs/images/waveform.png
+    docs/images/wheel.png
+    docs/images/workspace.png
+)

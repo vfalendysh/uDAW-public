@@ -1,0 +1,511 @@
+{
+  "uDAW Memory Mosaic": {
+    "description": "Learns the texture of the input and recomposes it with overlapping fragments of earlier audio.",
+    "controls": "Drag the sound mosaic to balance similarity and variety. Adjust memory, slice length, density, spread, air and afterimage.",
+    "use": "Play a few bars to fill the memory. Lower similarity for unexpected combinations or raise it to follow the performance."
+  },
+  "uDAW Prism Choir": {
+    "description": "Turns prominent notes in the incoming audio into an evolving ensemble of synthesized voices.",
+    "controls": "Drag across the spectrum to shape the vowel and bloom. Use focus, drift, width, breath, sustain and gravity to refine the voices.",
+    "use": "Try a sustained guitar chord. Set the vowel on the display, then lower Mix to keep the original attack."
+  },
+  "uDAW Orbit Theatre": {
+    "description": "Moves a stereo scene around the listener using timing, shading and early reflections that respond to the input.",
+    "controls": "Drag the orbit to change radius and tilt. Adjust speed, spread, distance, response, reflections and focus.",
+    "use": "Listen on headphones. Start with slow motion and add response to let louder or brighter phrases influence the movement."
+  },
+  "uDAW Glass Comet": {
+    "description": "Breaks each attack into three frequency bands that echo at different times.",
+    "controls": "Drag across the display to set time and fracture. Add crossing, drift and feedback for movement.",
+    "use": "Leave pauses between plucked notes to hear the separate arrivals."
+  },
+  "uDAW Orbit Loom": {
+    "description": "Sweeps six phase stages in offset stereo cycles to bring out moving notches in the sound.",
+    "controls": "Drag to set centre frequency and depth. Adjust the orbit rate, feedback and stereo spread.",
+    "use": "Try electric keys or sustained strings. Increase feedback for a more resonant sweep."
+  },
+  "uDAW Radio Wave": {
+    "description": "A simulated AM, FM and shortwave receiver that treats your audio as the broadcast.",
+    "controls": "Tune the dial or drag the scale. Set bandwidth, drive, noise, interference, drift, automatic sweep, mix and level.",
+    "use": "Start on a station and tune away for static and whistles. Add a slow sweep to scan automatically. Noise can continue during silence."
+  },
+  "uDAW Graphic EQ 32": {
+    "description": "A 32-band graphic equalizer with adjustable output gain and factory curves.",
+    "controls": "Individual bands, Smooth for moving nearby bands together, 12 quick curves, output gain and the preset drawer.",
+    "use": "Start flat, lower the bands that mask other instruments, then match the output level for comparison."
+  },
+  "uDAW Smoozy Board": {
+    "description": "A fixed chain of six pedals for guitar, with a compressor, three overdrives, delay and reverb.",
+    "controls": "Individual footswitches, compression and blend, drive voicing and gain, delay feedback and time, reverb mode and tone.",
+    "use": "The input is on the right. Choose a board patch, then listen to one drive at a time. Reduce the level of the first pedal before stacking more gain."
+  },
+  "uDAW Guitar Pedalboard": {
+    "description": "Modular guitar and bass stompbox board with gates, drives, modulation, delay, reverb, pitch, utility and cabinet pedals.",
+    "controls": "Pedal order, individual bypass and controls, parallel split and mix, expression assignments, scenes, tempo sync and the factory patch browser.",
+    "use": "Start with a gate before gain for ordinary noise control. A clean-key gate can listen at the board input while reducing noise later in the chain. Put the main drive before the amp. Use a low-mix chorus, a short echo or a longer reverb for clean atmospheric guitar."
+  },
+  "uDAW Sound Meadow Pedalboard": {
+    "description": "Guitar and bass pedalboard with the same pedal engine, a compact scrollable deck and its own favorites.",
+    "controls": "Pedal order, bypass, effect settings, expression, tempo and scene controls. Browse or save full board patches.",
+    "use": "Build a stompbox chain for a guitar or bass input. The chain can split into parallel paths. Use a dedicated amp and cabinet stage when the board patch needs one."
+  },
+  "uDAW Amp Studio": {
+    "description": "Guitar and bass amp, cabinet and microphone simulator with clean, crunch, high-gain and bass voices.",
+    "controls": "Drive shapes breakup. Bass, Mid, Treble and Presence shape the amp. Master sets output. Choose a cabinet and adjust mic type, position, distance or angle. Blend a second mic, room sound or stereo effect.",
+    "use": "Put after guitar drive pedals as a complete amp-and-cabinet stage. Start with a clean model and modest Drive for atmospheric guitar. Add Treble or Presence for more bite, or move the mic toward the speaker center. Use the cabinet bypass when a separate cabinet IR is desired."
+  },
+  "uDAW Sound Meadow Amp Studio": {
+    "description": "Sound Meadow amp and cabinet simulator for guitar, bass and acoustic instruments. Includes Cedar Acoustic for acoustic pickups, Metro Jazz for compact stereo cleans, Iron Bass for bass, Boardwalk and Fairground for clean pedal platforms, Red Wheat for open-back valve cleans, Brass Practice, Gold Pocket and Nickel Pocket for small-combo breakup, and Chrome Triple, Gold Rail and Night Grid for driven heads. Each has a factory rig.",
+    "models": {
+      "Crown Lead 100": "Power-stage crunch with a broad upper midrange and an open, percussive attack.",
+      "Grindline 120": "Two-stage high gain with a firm pick attack, strong upper mids and tight palm mutes.",
+      "Notch Lead": "Focused cascaded lead with a lean low end before distortion and a firm lower-mid punch afterward.",
+      "Suede Overdrive": "Touch-sensitive overdrive with rounded treble, forward mids and a smooth transition from clean to lead.",
+      "Granite Clean 100": "A stiff, high-headroom valve clean with bright attack and strong low-mid detail.",
+      "Whitefire Lead 100": "Smooth, harmonically dense high gain with tight bass and a long, rounded lead sustain.",
+      "Fliptop Studio Bass 1x15": "Round single-speaker studio bass with a soft transient and a thick, even low-mid sustain.",
+      "Tower Bass 300": "Big valve bass headroom with strong lows, a firm midrange and gradual power-stage compression.",
+      "Silver Four 4x10": "Open-back four-speaker clean with a wide attack, lively highs and firm low mids when pushed.",
+      "Bell Club 1x12": "Compact chime with a lean bottom, clear upper mids and rounded output-stage breakup.",
+      "Honeybreak 2x12": "Open twin speakers, soft valve sag and a woody crunch that follows the pick.",
+      "Silver Crown 100": "Clipped upper mids and a chewy attack with more compression than an open non-master-volume stack.",
+      "River Fifteen 1x15": "Big open 15-inch clean with broad lows and an easy transition into warm breakup.",
+      "Ribbon Brown 2x12": "Warm twin-speaker valve breakup with smooth treble and a soft, rounded pick transient.",
+      "Tweed Pocket 1x8": "Tiny single-ended tweed amp with early breakup, soft sag and a narrow open-back speaker bite.",
+      "Sterling Clean 100": "Broad, high-headroom clean with controlled lows, a glassy top end and hard pick definition.",
+      "Walnut Express 35": "Quick breakup and clear pick response that becomes bright, harmonically rich crunch as Drive rises.",
+      "Twin Chime 2x12": "Dense EL84-style chime with chewy mids, crisp treble and an assertive twin-speaker attack.",
+      "Velvet Stack 100": "Thick multistage overdrive with rounded highs, present mids and a soft attack under heavy gain.",
+      "Iron Gate 100": "Dry, fast high gain with a compact low end and focused lower mids for tight riffing.",
+      "Copperfield 120": "Thick, fuzzy vintage crunch with a broad lower-mid push and a softer low end at high Drive.",
+      "Club Eighteen 1x12": "Small British combo with chewy mids, soft low-end sag and a gradual transition into crunch.",
+      "Canyon Lead 1x12": "Early cascaded lead sound with rounded clipping, singing mids and a wider low end than later high-gain heads.",
+      "Contour Lead 1x12": "Tight, layered gain with a strong EQ contour, firm bass after clipping and a controlled top end.",
+      "Prairie Special 1x12": "Open-back combo with full cleans, soft output-stage compression and warm, rounded overdrive.",
+      "Razor Stack 100": "Very tight modern gain with a sharp leading edge, dense sustain and bass firm enough for low tunings.",
+      "High Plains 150": "Large, saturated drive with more low-end weight and power-stage headroom than the smaller rectifier-style head.",
+      "Tectonic Lead": "Dark high gain with wide low mids, heavy sustain and a less sharp top end for down-tuned guitars.",
+      "Cutline Eighteen 1x12": "Articulate small combo with a crisp cut, elastic mids and enough headroom for a drive pedal.",
+      "Turquoise Club 1x12": "Vintage combo voice with a bright clean attack and soft tweed-like compression when driven.",
+      "Clearwater Reverb Head": "Full, touch-sensitive clean with rounded highs, robust headroom and a smooth edge as Drive rises.",
+      "Pine Room 1x12": "Dynamic clean and edge-of-breakup with a rounded top, clear mids and soft power-stage compression.",
+      "Black Lantern 1x12": "Fast, harmonic-rich crunch with a clear top end and controlled bass as the combo saturates."
+    },
+    "controls": "Choose a clean, crunch, high-gain or bass amp. Drive, Bass, Mid, Treble and Presence shape the sound and Master sets level. Choose a built-in cabinet, load a WAV impulse response, or bypass the cabinet. Enable each microphone independently and choose its profile, level, and pan. Pan applies only to stereo output. Stereo Pair starts Mic 1 at 50% left and Mic 2 at 50% right when both mics are audible. Pan adjusts each mic from that starting point. Mic presets include Close Center, Close Edge, Close and Room, and Stereo Speakers. Mic 1 placement and Mic 2 placement offer Front, Overhead, and Room Corner. Front and Overhead share the grille aim point (horizontal and vertical offset) and distance. Front has adjustable angle. Overhead points straight down and moves along the same perpendicular distance axis as Front. Room Corner has independent horizontal position, height, and distance from the cabinet face. Overhead has a more diffuse response. Room Corner distance changes arrival time, direct level, and reflection timing. Moving sideways or up and down changes the off-axis response. Room mix adds separate ambience. Stereo Jazz combos support chorus or vibrato.",
+    "use": "Use after a pedalboard or overdrive as a complete amplifier and cabinet stage. Start with a clean amp, moderate Drive and a close off-center mic for an open clean tone. Move the mic toward the cone center or add Presence for more attack. Amp Studio .udawamp preset files load directly in this edition. Earlier dual-mic blend settings are converted to the equivalent independent levels."
+  },
+  "uDAW NAM Loader": {
+    "description": "Runs a Neural Amp Modeler capture of a physical signal chain.",
+    "controls": "Input sets how hard the capture is driven. Output level matches the capture to the rest of the track.",
+    "use": "Use an amp-only capture before a cabinet IR, or a full-rig capture as the whole amp-and-cab stage.",
+    "requirements": "Load a local .nam capture. The sound and whether a cabinet is included depend on the selected capture."
+  },
+  "uDAW Cabinet IR Loader": {
+    "description": "Applies a guitar or bass speaker impulse response to an amp signal. Includes factory voices and accepts custom WAV IRs.",
+    "controls": "Select the response, Mix and Output trim. Mix controls the filtered versus direct signal.",
+    "use": "Put after an amp head or amp-only capture. Start with full wet for a direct amp chain. Avoid stacking it after a full-rig capture unless that extra filtering is deliberate."
+  },
+  "uDAW Echo Chamber": {
+    "description": "A moving stereo chamber that creates rhythmic reflections and long feedback tails.",
+    "controls": "Reflection timing and motion choose the rhythm and movement. Orbit period sets movement speed. Feedback extends the repeats. Reflection mix, Direct signal and Stereo width balance the result.",
+    "use": "Put near the end of a guitar or synth chain for moving space and repeats. Keep Feedback and Reflection mix low when the dry attack needs to remain prominent."
+  },
+  "uDAW Spring Tank": {
+    "description": "Driven spring reverb with a metallic, resonant tail for guitar and other audio.",
+    "controls": "Drive pushes the tank, Decay sets the tail, Tone changes its brightness, Pickup position changes its character and Mix balances wet and dry.",
+    "use": "Put after an amp for surf-style spring rings or use a low Mix to give clean picking a short, bright space."
+  },
+  "uDAW Reflection Sequencer": {
+    "description": "A programmable stereo echo that arranges discrete reflections into a repeating rhythmic pattern.",
+    "controls": "Time division sets the grid. Edit the reflection pattern and adjust Feedback, Reflection mix and Direct signal.",
+    "use": "Use on sparse guitar, synth or percussion when the reflections should form part of the groove."
+  },
+  "uDAW Resonance Room": {
+    "description": "A bank of pitched resonances that rings in a selected note or chord voicing.",
+    "controls": "Root note, Chord voicing, Octave and Octave extension set the pitches. Decay, Overtones and Mix shape the resonant tail.",
+    "use": "Match the root and chord to the arrangement, then feed in plucks, drums or washes. Reduce Mix for a subtle harmonic bed."
+  },
+  "uDAW Acoustic Spaces": {
+    "description": "A spatial effect with modeled environments and scene-specific acoustic responses.",
+    "controls": "Environment selects a space. Size, Absorption and additional space change reflection character and scale. Mix sets how much room is heard.",
+    "use": "Place vocals, instruments or sound effects in a defined environment. Raise Absorption to soften the reflected top end."
+  },
+  "uDAW Bloom Reverb": {
+    "description": "Multi-mode reverb with Room, Hall, Plate, Spring, Modulate, Delay + reverb, Shimmer and Dynamic modes.",
+    "controls": "Effect level changes how much reverb you hear. Time lengthens the decay. Tone changes the brightness of the tail.",
+    "use": "For more reverb, raise Effect level. For a longer trail, raise Time. Use Room or Plate for a closer sound, Hall for depth and Shimmer for a pitched ambient wash."
+  },
+  "uDAW Stereo Tempo Delay": {
+    "description": "Free-time or beat-synced stereo delay with stereo and ping-pong routing.",
+    "controls": "Delay sync or Delay Time sets spacing. Feedback adds repeats. Repeat tone filters the echoes. Ducking pulls repeats down during loud input. Mix sets wet level.",
+    "use": "Use a short free-time delay for slap, a synced subdivision for rhythmic echoes, or gentle ducking to keep a vocal or guitar phrase clear."
+  },
+  "uDAW Counterphrase": {
+    "description": "Captures a played phrase and answers when the input falls quiet. New playing fades out the reply.",
+    "controls": "Reply voice and Reply timing shape the answer. Wait for silence and Input threshold determine when it starts. Maximum phrase and Reply level control capture length and level.",
+    "use": "Leave deliberate spaces between guitar or synth phrases. Set the threshold above noise so it can recognize the gaps."
+  },
+  "uDAW Vinyl Crackle": {
+    "description": "Overlays record crackle, pops and surface noise on a track or whole mix.",
+    "controls": "Crackle density sets event frequency, Pop level sets their loudness, Crackle tone shapes their brightness and Surface noise adds a steady layer.",
+    "use": "Use on a local track or intro for record texture. Keep the noise low for a subtle result. The noise fades when input becomes silent."
+  },
+  "uDAW Ice Relay": {
+    "description": "Live granular effect that can flow with the input or freeze a captured moment.",
+    "controls": "Capture mode, Grain length, Density, Scatter, Pitch and Mix control fragmentation, drift and how much dry audio remains.",
+    "use": "Feed it a sustained note or chord in Flow before freezing. Add scatter or transposition for a moving texture under the dry performance."
+  },
+  "uDAW Signal Weather": {
+    "description": "Degrades an input like an unstable transmission with packet repeats, interruptions, bandwidth limits and grit.",
+    "controls": "Transmission selects the behavior. Loss and Packet length set interruptions. Bandwidth, Grit and Mix set the tone and strength.",
+    "use": "Use on a vocal, drum break or transition. Reduce Mix or Loss when speech or rhythmic transients must stay clear."
+  },
+  "uDAW Switchyard": {
+    "description": "An eight-step tempo effect that passes, gates, repeats or reverses audio.",
+    "controls": "Choose an operation per step. Step length sets timing. Depth, Crossfade, Tone and Mix control the intensity and edges.",
+    "use": "Use a few repeat or reverse steps for fills. Repeat and reverse read the preceding step, so feed the pattern continuous audio."
+  },
+  "uDAW Interactive Dynamic EQ": {
+    "description": "Four parametric bands with static and level-dependent gain, an analyzer and independent stereo, mid or side routing.",
+    "controls": "Each band exposes Frequency, Gain, Q, Dynamic range, Threshold and Routing. Negative dynamic range applies level-dependent reduction.",
+    "use": "Use a narrow dynamic cut for an intermittent harsh frequency. Use a broad static boost for a sustained tonal change. Start in stereo unless the problem is specific to center or width."
+  },
+  "uDAW True-Peak Limiter": {
+    "description": "Controls inter-sample peaks with a true-peak output ceiling.",
+    "controls": "Input gain drives the limiter. True-peak ceiling sets the target upper bound. Release changes recovery.",
+    "use": "Place near the end of a master or bus chain. Raise input conservatively and lower the ceiling to leave headroom."
+  },
+  "uDAW Tempo Curve Shaper": {
+    "description": "Repeats a drawn volume curve in musical time for ducking, pumping and rhythmic fades.",
+    "controls": "Draw the curve, select Cycle length, shift Phase offset and blend it with Mix. Stopped tempo controls the stopped preview.",
+    "use": "Use on bass or synth for rhythmic ducking. For a four-on-the-floor pulse, start with a short dip and a smooth recovery."
+  },
+  "uDAW Pitch Correction": {
+    "description": "Moves the pitch of a monophonic vocal or instrument toward notes in a selected musical scale.",
+    "controls": "Musical key and Scale constrain notes. Correction amount sets strength. Shorter Retune time makes transitions more immediate. Preserve formants keeps more of the source timbre.",
+    "use": "Put early in a vocal chain, before space effects. Use slower, partial correction for subtle tuning and high correction with fast retune for a stepped effect.",
+    "requirements": "Use a single melodic voice and set the key and scale when key-specific correction is wanted."
+  },
+  "uDAW Pitch Harmonizer": {
+    "description": "Adds a scale-aware harmony voice to a monophonic melody.",
+    "controls": "Musical key, Scale and Harmony interval set the added notes. Mix and Transition time control audibility and speed. Preserve formants changes the shifted tone.",
+    "use": "Start with a quiet harmony blend on a single vocal or guitar line. Choose the song's key for diatonic intervals."
+  },
+  "uDAW Transient Designer": {
+    "description": "Changes the front and body of a sound by shaping attack and sustain independently.",
+    "controls": "Raise Attack for more snap or lower it to soften hits. Raise Sustain for more body or reduce it to shorten room and ringing.",
+    "use": "Use on drums, bass or picked guitar. Compare with the dry signal at a similar level."
+  },
+  "uDAW Multiband Drive": {
+    "description": "Splits the signal into three bands and saturates each independently.",
+    "controls": "Low, mid and high drive set saturation per band. Low and high crossovers select the split points. Mix blends processed and dry.",
+    "use": "Add midrange grit to bass while keeping the lows steady, or add light top-end harmonics without driving the full signal."
+  },
+  "uDAW Retro Texture": {
+    "description": "Adds pitch drift, bandwidth limits, digital quantization and noise for worn or low-resolution textures.",
+    "controls": "Drift and flutter create motion. Bit depth and Bandwidth change resolution and top end. Noise and Mix control how noticeable the treatment is.",
+    "use": "Use before spacious effects for worn keys, guitar or a filtered intro. A low Mix preserves more of the original attack."
+  },
+  "uDAW Voice Changer": {
+    "description": "Shifts vocal pitch and resonance independently and can blend the shifted voice with the original.",
+    "controls": "Voice style sets a starting point. Pitch adjustment changes notes. Formant adjustment changes perceived size or brightness. Mix and Output trim set balance and level.",
+    "use": "Use a low Mix for a double. Raise it for a character voice. Change formants on their own when the melody should stay at its original pitch."
+  },
+  "uDAW Robot Voice": {
+    "description": "A vocal effect with a built-in synth vocoder, metallic ring modulation and a narrow radio voice.",
+    "controls": "Voice effect selects the mode. Carrier pitch sets the synth or ring frequency. Clarity changes intelligibility in Vocoder mode and drive in Radio mode. Mix balances the original voice.",
+    "use": "Feed a clear vocal into Vocoder for synth speech, Ring robot for a metallic sound, or Radio voice for a narrow driven voice."
+  },
+  "uDAW Pulse Grid": {
+    "description": "An electronic drum instrument and step sequencer with two pattern banks.",
+    "controls": "Edit voice and step settings. Pattern playback selects A, B or A / B. Swing offsets the groove and Output trim sets level.",
+    "use": "Use on a MIDI track for programmed rhythms. Use alternating patterns for variation and the audition tempo when previewing the sequencer independently."
+  },
+  "uDAW Copper Duo": {
+    "description": "A two-oscillator synth with mono and duo modes, sub oscillator, noise and a resonant driven filter.",
+    "controls": "Waveforms, octaves, levels, detune and sync set oscillator tone. Cutoff, resonance, drive and filter slope shape it. Separate filter and amp envelopes, glide and modulation shape performance.",
+    "use": "Pick Mono for bass or legato leads. Pick Duo for two-note textures. Shorten envelopes for plucks or add glide for sliding bass lines."
+  },
+  "uDAW Glass Current": {
+    "description": "Eight-voice hybrid synth combining a saw/pulse/triangle oscillator with a phase-modulated digital oscillator.",
+    "controls": "Wave A sets the base waveform. Digital mix blends Oscillator B. Ratio, Shape, Octave and Detune change B's tone. Cutoff, Resonance, Drive, ADSR, Filter LFO and Stereo spread shape brightness, motion and width.",
+    "use": "For softer pads, lower Cutoff and lengthen Attack and Release. For glassier keys, add Digital mix and experiment with Ratio B. For a brighter existing patch, start with Cutoff before changing oscillator character."
+  },
+  "uDAW Night Loom": {
+    "description": "Eight-voice instrument for slowly moving drones, overtones and sustained harmonies.",
+    "controls": "Character and Intervals set the layers. Gate mode selects held notes or latch behavior. Bloom, Drift, Tone and Space shape movement and depth.",
+    "use": "Use on a MIDI track for sustained chords, transitions and drones. Latch when the scene needs to continue after key release."
+  },
+  "uDAW Day in Tokyo": {
+    "description": "Playable urban soundscape with trains, recorded stereo traffic from Hiroo, crowds, pedestrian crossing signals and electric keys.",
+    "controls": "Playback selects keyed or continuous scenes. Train type and Signal type set sources. Train rate sets train frequency. In Free running, Signal rate sets signal frequency. In Crosswalk, it changes the wait between walk phases. Traffic mixes in the Hiroo recording. Crosswalk alternates traffic with recorded Shibuya pedestrians and Japanese pedestrian signals. Piyo Piyo and Cuckoo play stereo field recordings during the walk phase. Keys balances the playable layer.",
+    "use": "Use keyed playback for note-controlled ambience or Continuous scene for background. Use First Platform for recorded trains and footsteps, Rain at the Crossing for wet streets and pedestrian signals, or Quiet Blocks for night traffic. The Field scene selector chooses a timeline-repeatable recording arrangement."
+  },
+  "uDAW Spirit of Kyoto": {
+    "description": "Playable Kyoto garden soundscape with recorded bamboo, water harp, singing bowl, wind, and Kyoto dialect voices, plus a breathy plucked layer.",
+    "controls": "Playback selects keyed or continuous scenes. Recordings blends the bamboo, water, and bell models with field recordings. Wind and Voices add separate ambience. Keys balances the pitched layer.",
+    "use": "Use Water Harp Court, Cicada Path, or Evening Bells for distinct field scenes. The Field scene selector chooses an arrangement that follows the timeline."
+  },
+  "uDAW Reinisfjara": {
+    "description": "Playable North Atlantic scene with recordings of Icelandic surf, wind, cascades, cave drips and runoff, plus modeled ice and geysers.",
+    "controls": "Weather changes scene movement. Playback selects keyed or continuous scenes. Adjust the individual sources and Ice level.",
+    "use": "Play MIDI notes for pitched ice strikes, or use the Field scene selector for a repeatable continuous arrangement. Try Under the Falls or Cave at Thaw for distinct recordings."
+  },
+  "udaw.gate": {
+    "description": "Reduces low-level sound when the signal drops below a threshold.",
+    "controls": "Threshold sets when the gate closes. Attack and Release shape its timing.",
+    "use": "Set threshold just above idle noise. Increase release if quiet decays cut off too early."
+  },
+  "udaw.compressor": {
+    "description": "Controls dynamic range by reducing loud passages.",
+    "controls": "Threshold and Ratio set the amount of compression. Attack and Release control timing. Makeup gain offsets the lost level.",
+    "use": "Use a moderate ratio for leveling. Slow the attack to keep more of the front of drums or picked notes."
+  },
+  "udaw.limiter": {
+    "description": "A stock peak limiter for controlling loud transients.",
+    "controls": "Threshold sets the point where limiting begins. Release shapes recovery.",
+    "use": "Place after other processing for peak control. Use the separate True-Peak Limiter when an inter-sample ceiling is needed."
+  },
+  "udaw.reverb": {
+    "description": "Basic stereo reverb for adding room and depth.",
+    "controls": "Room size sets the space, Damping softens high-frequency reflections and Mix sets the amount.",
+    "use": "Use a low wet level for subtle space. Increase damping if the tail competes with the dry top end."
+  },
+  "udaw.equalizer": {
+    "description": "Graphic EQ with fixed frequency bands for direct tonal changes.",
+    "controls": "Each frequency slider cuts or boosts its band.",
+    "use": "Make broad small changes for general tone. Use Parametric EQ when you need to choose a precise frequency or bandwidth."
+  },
+  "udaw.gain": {
+    "description": "Applies clean level trim to the signal at this point in the chain.",
+    "controls": "Gain raises or lowers the insert signal.",
+    "use": "Place before nonlinear effects to change their input level, or after them to match output level."
+  },
+  "udaw.parametric-eq": {
+    "description": "Five-band static equalizer with shelves, bell filters and separate low and high cuts.",
+    "controls": "Frequency and Gain tune each band. Q sets bell bandwidth. Low cut and High cut remove spectral extremes.",
+    "use": "Use low-cut for rumble, a narrow bell for a resonance, or a broad high shelf for a small brightness change."
+  },
+  "udaw.de-esser": {
+    "description": "Reduces excessive levels in a focused sibilance band.",
+    "controls": "Sibilance frequency and Bandwidth locate the problem. Threshold, Maximum reduction and Release tune the action.",
+    "use": "Use on vocals for strong esses, with moderate reduction so consonants remain clear."
+  },
+  "udaw.modulation-rack": {
+    "description": "Switchable chorus, tremolo, vibrato and rotary speaker effects.",
+    "controls": "Mode selects the effect. Rate and Depth change motion, Stereo width spreads it and Mix sets effect amount.",
+    "use": "Use a slow low-depth chorus for width, tremolo for level pulses, vibrato for pitch motion or rotary for a moving speaker sound."
+  },
+  "udaw.saturation": {
+    "description": "Adds harmonics with tape or tube saturation.",
+    "controls": "Mode chooses the saturation curve. Drive changes intensity, Tone colors it, Output trim level-matches and Mix blends dry and wet.",
+    "use": "Use a small amount for body or warmth. Increase drive for audible distortion."
+  },
+  "udaw.dynamic-eq": {
+    "description": "Three-band dynamic equalizer for level-sensitive cuts and boosts.",
+    "controls": "Set band frequencies and dynamic gain along with Threshold and Release.",
+    "use": "Use for tonal problems that appear only on louder notes. Choose the four-band Interactive Dynamic EQ for individual band routing."
+  },
+  "udaw.tempo-ducker": {
+    "description": "Ducks volume and recovers on a repeating grid tied to the project tempo.",
+    "controls": "Cycle length, Phase offset and Recovery curve control timing. Recovery, Depth and Mix set intensity.",
+    "use": "Use for a regular pumping effect on bass or pads that follows the beat."
+  },
+  "udaw.vintage-space": {
+    "description": "Modulated hall, chamber and plate reverbs.",
+    "controls": "Choose the Space shape and adjust decay, tone, movement and wet balance.",
+    "use": "Use on synths or vocals for a moving vintage tail, or choose plate to give a vocal sustain."
+  },
+  "udaw.volume-pattern": {
+    "description": "Shapes level with an eight-step repeating rhythm.",
+    "controls": "Edit step levels and set Cycle length, Phase offset, Smoothing and Mix.",
+    "use": "Use for stepped grooves or smooth the edges for rhythmic swells."
+  },
+  "udaw.master-finish": {
+    "description": "Mastering stage combining tonal tilt, linked compression and look-ahead sample-peak limiting.",
+    "controls": "Input gain, Bus compression, Tonal tilt, Output ceiling and Release.",
+    "use": "Use late in a bus or master chain for a small tonal and dynamics adjustment. Keep the tilt and compression subtle for transparent finishing."
+  },
+  "udaw.studio-room": {
+    "description": "Stereo room with adjustable early reflections and decay.",
+    "controls": "Choose the room shape and balance early reflections, decay, tone and mix.",
+    "use": "Place drums, vocals or dry instruments in a compact shared room. Favor early reflections when a long tail would cloud the rhythm."
+  },
+  "udaw.spectral-tamer": {
+    "description": "Suppresses loud frequency bins within a chosen region.",
+    "controls": "Focus low and Focus high set the affected frequency range. Threshold, Maximum reduction, Release and Mix tune the action.",
+    "use": "Use for changing harshness across a band of frequencies, with modest reduction to keep the source lively."
+  },
+  "udaw.mix-enhancer": {
+    "description": "Blends stereo three-band compression with the unprocessed mix.",
+    "controls": "Character switches Warm, Clear, Punchy or Even band voicing. Amount sets the blend and Output trim matches level.",
+    "use": "Try low Amount on a drum bus or mix for gentle cohesion."
+  },
+  "udaw.amp-head": {
+    "description": "Stock guitar amp stage with clean and overdriven voices and no dedicated cabinet stage.",
+    "controls": "Amp model sets voicing. Drive changes breakup. Bass, Mid, Treble, Presence and Master shape tone and level.",
+    "use": "Put after drive pedals and before a cabinet IR for a direct guitar chain. Start with Jazz Clean and low Drive for a clear base."
+  },
+  "udaw.studio-clipper": {
+    "description": "Oversampled hard or soft clipping for peak shaping and saturation.",
+    "controls": "Choose the clipping curve and set how hard the signal hits it.",
+    "use": "Use for short drum transients or deliberate saturation. Compare at matched output before pushing the clipping further."
+  },
+  "udaw.console-drive": {
+    "description": "Adds color with three original saturation circuits and parallel blending.",
+    "controls": "Circuit selects the curve. Drive, Tone and dry blend set character and intensity.",
+    "use": "Use lightly on tracks, drums or a bus for harmonics without taking over the original sound."
+  },
+  "udaw.tube-shelf-eq": {
+    "description": "Broad overlapping boost and cut curves for bass and air.",
+    "controls": "Set Bass frequency and Air frequency, then adjust the low and high boost or cut.",
+    "use": "Use small moves for gentle bass weight or top-end lift."
+  },
+  "udaw.studio-channel-strip": {
+    "description": "Combines input trim, filtering, EQ and compression.",
+    "controls": "Use trim and Low cut to set the input, EQ to shape tone and compression controls to level it.",
+    "use": "Use early on a vocal or instrument when basic filtering, tone and dynamics are needed together."
+  },
+  "udaw.live-loop": {
+    "description": "Captures recent audio and repeats, reverses or freezes it.",
+    "controls": "Loop mode sets playback behavior. Capture length sets the beat or bar window. Loop mix balances the buffer with live audio.",
+    "use": "Trigger Capture / Release during playback for a live break or transition.",
+    "requirements": "Needs recent audio in its live buffer."
+  },
+  "udaw.reference-ab": {
+    "description": "Switches monitoring between the current mix and a reference file, with optional level matching.",
+    "controls": "Listen to switches Mix and Reference. Level matching and Reference trim aid fair comparisons.",
+    "use": "Add at the end of the master chain for monitoring. Reference audio is excluded from offline renders.",
+    "requirements": "Load a local audio file as the reference."
+  },
+  "udaw.layered-keys": {
+    "description": "Polyphonic stock keyboard with layered sound choices.",
+    "controls": "Choose Sound and Layer mix, then shape Filter cutoff, Attack, Release, Stereo width and Output trim.",
+    "use": "Blend for a thicker keys tone or slow the envelope for a softer chord layer."
+  },
+  "udaw.wavetable-synth": {
+    "description": "Polyphonic stock wavetable synth with two wave banks and assignable modulation.",
+    "controls": "Wave bank and Wave position set oscillator tone. Motion and modulation routes animate it. Cutoff and the envelope control color and articulation.",
+    "use": "Open Cutoff for brightness or automate Wave position for changing harmonics. Add Stereo width for pads."
+  },
+  "udaw.electric-piano": {
+    "description": "Stock electric piano with selectable pickup tones.",
+    "controls": "Pickup model and Pickup bite shape key tone. Tremolo depth and rate, Stereo chorus and Filter cutoff shape movement and color.",
+    "use": "Use gentle chorus or tremolo for warm chord backing. Increase Pickup bite for more attack."
+  },
+  "udaw.modular-mono": {
+    "description": "Monophonic synth with a patchable modulation matrix and a 32-step sequencer.",
+    "controls": "Waveform, Pulse width, filter modes, envelope and Glide shape the voice. Patch sources to destinations and set clock, division and gate length.",
+    "use": "Use for basslines, leads or sequenced patterns. Add accents or glide to individual steps and sync the clock to the project for timed patterns."
+  },
+  "udaw.program-bank": {
+    "description": "Multichannel MIDI instrument with 128 synthesized programs and 47 percussion voices.",
+    "controls": "Program selects the default sound from 1 to 128. MIDI program changes select a sound per channel. Brightness, Attack, Release, Stereo width and Output shape the sound.",
+    "use": "Choose Program Bank on a MIDI track for multichannel arrangements. Channel 10 plays percussion on notes 35 to 81."
+  },
+  "uDAW Helix 13": {
+    "description": "MIDI-triggered synthesizer with 13 pitch steps and a 20-position effect cycle.",
+    "controls": "Set the interval for each step and choose how long each glyph holds. MIDI clock advances with incoming notes. The 1/16 clock reads the project position when notes arrive.",
+    "use": "Play a repeated note or chord to hear the pitch and effects cycles interact. Use the envelope, filter, delay and room to shape the resulting patch."
+  },
+  "udaw.track-keys": {
+    "description": "The default built-in MIDI keyboard sound.",
+    "controls": "MIDI notes and velocity control the voice.",
+    "use": "Use for playing or sketching chords and melodies on a MIDI track."
+  },
+  "udaw.track-analog-synth": {
+    "description": "A native MIDI track synth with oscillator, filter and envelope settings.",
+    "controls": "Choose a preset or shape its oscillator and filter. Change the envelope for short plucks or sustained notes.",
+    "use": "Use for bass, leads or pads on a MIDI track."
+  },
+  "udaw.track-drum-kit": {
+    "description": "A native MIDI drum kit for playing or sequencing percussion.",
+    "controls": "MIDI notes select drum sounds. Velocity changes hit strength.",
+    "use": "Use for MIDI drum parts or the track's automatic drummer."
+  },
+  "uDAW Stereo Width": {
+    "description": "Mid-side stereo width and output trim with a vectorscope and correlation meters.",
+    "controls": "Width adjusts the side signal. Space and Drift add stereo detail. Depth controls the expansion amount. Output trims both channels.",
+    "use": "Start at 100% with expansion off for the original image. Monitor in mono while adjusting Depth to check fold-down compatibility."
+  },
+  "uDAW Quickening Echo": {
+    "description": "Four pitch-shifting echoes with progressively shorter intervals.",
+    "controls": "Choose a tempo division or free time, then set time ratio, pitch step, feedback and mix.",
+    "use": "Use a short first interval and a positive pitch step for an ascending fill. Negative steps drop each repeat in pitch."
+  },
+  "uDAW Spectral Duck": {
+    "description": "Keyed spectral attenuation that leaves unrelated frequencies in the main signal intact.",
+    "controls": "Threshold, depth, attack, release, low and high limits, spread and mix.",
+    "use": "Insert on the backing track and select a vocal track as the sidechain. Limit the frequency range to carve space for the voice."
+  },
+  "uDAW Frequency Shift": {
+    "description": "Moves all frequencies by the same signed offset in hertz.",
+    "controls": "Shift, Fine and Mix.",
+    "use": "Try a small offset with the dry signal for slow beating or move the fully wet signal by 50 Hz to change the spacing of harmonics relative to the fundamental."
+  },
+  "uDAW Tape Gesture": {
+    "description": "Triggers a tape stop, forward, reverse or scratch gesture on recent stereo audio.",
+    "controls": "Gesture, length, trigger, free time, shuttle speed, crossfade and mix.",
+    "use": "Let the buffer fill, then trigger a gesture. Return Trigger to Ready before the next automated hit."
+  },
+  "uDAW Motion Filter": {
+    "description": "A bipolar filter with a tempo cycle, input follower and external key.",
+    "controls": "Sweep, depth, resonance, sensitivity, attack, release, stopped tempo, mix, source and cycle length.",
+    "use": "Use Manual with Sweep at zero for a clear center. Move left to cut highs or right to cut lows. Automate Sweep or choose a modulation source."
+  },
+  "uDAW Carrier Voice": {
+    "description": "A sixteen-band vocoder with self, synth, noise and external carriers.",
+    "controls": "Carrier, synth pitch, drive, attack, release, shift, tilt, mix and output.",
+    "use": "Insert on a voice track. Choose External and route a sustained synth into the key input to articulate it with the voice."
+  },
+  "uDAW Beat Repeat": {
+    "description": "Repeats a beat slice up to eight times, following the project tempo.",
+    "controls": "Mode, length, trigger, tighten, decay, crossfade and mix.",
+    "use": "Fill the buffer during playback. Trigger an eight-hit roll and adjust Tighten to shorten the later repeats."
+  },
+  "uDAW Phase Align": {
+    "description": "Measure timing and polarity between stereo channels.",
+    "controls": "Measurement or correction, polarity, left offset, search range and crossfade.",
+    "use": "Measure a correlated pair first. If the reading is stable, switch to Correct and audition a small offset or polarity change."
+  },
+  "uDAW Optical Level": {
+    "description": "Linked optical gain reduction with recovery that responds to sustained input.",
+    "controls": "Threshold, ratio, attack, recovery, mix and output.",
+    "use": "Set the threshold so only the loudest notes move the meter. Lengthen recovery to smooth the end of a held phrase."
+  },
+  "uDAW Band Drive": {
+    "description": "Color four, five or six frequency bands independently.",
+    "controls": "Band count, crossover points, per-band drive and circuit, mix and output.",
+    "use": "Leave the bass clean and compare Round, Soft, Clip or Fold in the upper bands."
+  },
+  "uDAW Band Image": {
+    "description": "Shape stereo width independently in four bands.",
+    "controls": "Side level, crossover points, solo and meters.",
+    "use": "Use solo to hear each band, narrow the low end and keep an eye on mono compatibility."
+  },
+  "uDAW Band Dynamics": {
+    "description": "Three-band upward and downward compression.",
+    "controls": "Set thresholds, ratios, attack and release independently. Adjust the floor and boost limit for quiet signals.",
+    "use": "Lift soft details above the noise floor in one range while controlling peaks in another."
+  },
+  "uDAW Band Envelope": {
+    "description": "Shape transient attack and sustain independently in four frequency ranges.",
+    "controls": "Per-band attack, sustain, sensitivity, threshold, timing, output and solo plus three crossover frequencies.",
+    "use": "Solo a band to isolate the initial hit. Adjust attack and sustain, then release solo and listen to the combined signal."
+  },
+  "uDAW Wave Atlas": {
+    "description": "Play a four-oscillator wavetable synthesizer with two independent filters.",
+    "controls": "Oscillator routing, wavetable position, modulation, drive, arpeggiator and stereo delay.",
+    "use": "Send different oscillators through each filter. Try a sustained chord with a tempo-synced arpeggio."
+  },
+  "uDAW Vowel Keys": {
+    "description": "Play pitched vowels directly from MIDI.",
+    "controls": "Vowel, glide, breath, vibrato, unison and envelope controls.",
+    "use": "Hold a note and change the vowel. Increase breath and detune for an ensemble sound."
+  },
+  "uDAW Vocal Slicer": {
+    "description": "Play eight adjustable chops from a vocal sample or a factory syllable set.",
+    "controls": "Load a sample, edit the chop boundaries and set the root key, pitch, formant and level.",
+    "use": "Play MIDI notes 36 through 43 to trigger the eight chops. Other notes play the first chop chromatically. Drag the MIDI pattern to an instrument track to sequence the chops."
+  }
+}

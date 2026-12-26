@@ -1,0 +1,98 @@
+#pragma once
+
+#include <array>
+
+namespace studio
+{
+struct AmpStudioPreset
+{
+    const char* name;
+    const char* description;
+};
+
+inline constexpr int legacyAmpTrackPatches = 4;
+
+inline constexpr std::array ampStudioPresets {
+    AmpStudioPreset{"Wide '75 Chorus", "Clean silver-cone combo with the dry and modulated signals on separate speakers."},
+    AmpStudioPreset{"Warm Bossa Clean", "Small clean combo with a ribbon mic turned away from the center of the cone."},
+    AmpStudioPreset{"Tweed Edge", "Open-back tweed combo that breaks up as you dig in."},
+    AmpStudioPreset{"80s Tight Rhythm", "Focused high-gain head through a sealed 4x12 for palm-muted chords."},
+    AmpStudioPreset{"Copper Alley Clean", "A dry clean head with a bright open cabinet and a close condenser."},
+    AmpStudioPreset{"Soft Ribbon Combo", "Rounded clean combo with a ribbon mic and a little room."},
+    AmpStudioPreset{"Dry Shuffle Breakup", "Small open cabinet with a close mic and touch-sensitive breakup."},
+    AmpStudioPreset{"Studio Stack Crunch", "Midrange stack crunch with a short studio reflection."},
+    AmpStudioPreset{"Chime and Drift", "Bright alnico speakers with shallow stereo vibrato."},
+    AmpStudioPreset{"Midnight Valve Lead", "Dark cascaded sustain with an off-axis ribbon and room."},
+    AmpStudioPreset{"Sealed Palm Rhythm", "Dry ceramic stack with tightened lows and clear pick attack."},
+    AmpStudioPreset{"Arena Sustain", "Singing British stack lead with a distant mic and wide reflections."},
+    AmpStudioPreset{"Ironcrest Oversized Rhythm", "Broad high-gain rhythm through an oversized ceramic 4x12 with a close dynamic mic."},
+    AmpStudioPreset{"Ironcrest Ribbon Lead", "Softer high-gain sustain with a ribbon angled away from the cone and a touch of studio room."},
+    AmpStudioPreset{"Needlepoint Tight Rhythm", "Focused lows and clear pick attack through a British sealed 4x12."},
+    AmpStudioPreset{"Needlepoint Singing Lead", "A focused lead head with a ribbon mic and a short room reflection."},
+    AmpStudioPreset{"Silverline Bright Clean", "An open 2x12 with a close condenser and headroom for crisp chords."},
+    AmpStudioPreset{"Silverline Room Clean", "Rounder clean chords with an off-axis ribbon and natural room depth."},
+    AmpStudioPreset{"Harbor Deep Fingerstyle", "A clean bass combo with a deep 1x15 and a close, slightly off-center mic."},
+    AmpStudioPreset{"Harbor Pick Definition", "A more forward 1x15 bass sound with a condenser and extra midrange."},
+    AmpStudioPreset{"Spark Clean Pocket", "A dry compact cab with tight lows and space for a clean fingerstyle bass line."},
+    AmpStudioPreset{"Spark Bright Slap", "Quick transients and a closer condenser for slap and popping."},
+    AmpStudioPreset{"Foundry Round Fingerstyle", "A round 2x10 with a ribbon mic and broad low mids."},
+    AmpStudioPreset{"Foundry Driven Pick", "Warm preamp grit, a close dynamic, and extra midrange for picked lines."},
+    AmpStudioPreset{"Tweed Club Shuffle", "A warm tweed head into a 4x10 with just enough compression for a shuffle."},
+    AmpStudioPreset{"Maple Top Jazz", "A clean head with a ribbon angled off the cone for rounded chords."},
+    AmpStudioPreset{"Lantern Lead Combo", "A compact cascaded lead combo with softened highs and a small room."},
+    AmpStudioPreset{"Dry Rail Crunch", "A British stack with a close dynamic mic for dry, mid-forward chords."},
+    AmpStudioPreset{"Open Glass Chime", "A bright open cabinet and a little room for clean arpeggios."},
+    AmpStudioPreset{"Ironcrest Low String", "Tightened lows and a close mic for low-tuned rhythm playing."},
+    AmpStudioPreset{"Harbor Late Set", "A warm, nearly dry bass combo with a ribbon near the edge of the cone."},
+    AmpStudioPreset{"Foundry Clean Lift", "Broad bass low mids with a little more pick definition and clean headroom."},
+    AmpStudioPreset{"Compact Chorus", "Clear solid-state chords with a quick chorus split between two 10-inch speakers."},
+    AmpStudioPreset{"Dry Jazz Pair", "A dry 2x10 with a ribbon mic for a rounded attack and tight low end."},
+    AmpStudioPreset{"Amber Practice Clean", "A dry compact 1x10 with focused mids and a close condenser."},
+    AmpStudioPreset{"Amber Club Drive", "Firm solid-state breakup through a single 10-inch speaker with a short room reflection."},
+    AmpStudioPreset{"Brass Room Crunch", "Solid-state practice combo with a compact, bright speaker and gritty upper-mid breakup."},
+    AmpStudioPreset{"Cedar Fingerstyle", "Compact acoustic amp with a balanced high-headroom preamp and clear string detail."},
+    AmpStudioPreset{"Chrome Triple Lead", "High-gain valve head with compressed sustain, firm lows, and a broad midrange."},
+    AmpStudioPreset{"Iron Bass Pocket", "Solid-state bass combo with a firm low end, quick transient response, and clear upper mids."},
+    AmpStudioPreset{"Gold Rail Rhythm", "Compact two-channel-style valve head voiced for focused crunch and saturated leads."},
+    AmpStudioPreset{"Boardwalk Clean", "Wide solid-state combo with bright clean headroom and crisp pick attack for pedal chains."},
+    AmpStudioPreset{"Fairground Rhythm Clean", "A tight, clear twin-speaker combo with balanced mids and a touch of compression as Drive rises."},
+    AmpStudioPreset{"Night Grid Tight Drive", "Wide hybrid head with a tube-style preamp, firm attack, and a dry, tight low end."},
+    AmpStudioPreset{"Gold Pocket Breakup", "Small solid-state combo with a dark speaker, warm mids, and an edgy overdriven voice."},
+    AmpStudioPreset{"Nickel Pocket Edge", "Small practice combo with a narrow low end and a bright, dry attack."},
+    AmpStudioPreset{"Metro Stereo Clean", "Compact stereo solid-state combo with two small speakers and a quick, shallow split chorus."},
+    AmpStudioPreset{"Red Wheat Round Clean", "Open-back valve combo with a soft low end, clear upper mids, and touch-sensitive edge breakup."},
+    AmpStudioPreset{"Crown Lead 100", "Power-stage crunch with a broad upper midrange and an open, percussive attack."},
+    AmpStudioPreset{"Grindline 120", "Two-stage high gain with a firm pick attack, strong upper mids and tight palm mutes."},
+    AmpStudioPreset{"Notch Lead", "Focused cascaded lead with a lean low end before distortion and a firm lower-mid punch afterward."},
+    AmpStudioPreset{"Suede Overdrive", "Touch-sensitive overdrive with rounded treble, forward mids and a smooth transition from clean to lead."},
+    AmpStudioPreset{"Granite Clean 100", "A stiff, high-headroom valve clean with bright attack and strong low-mid detail."},
+    AmpStudioPreset{"Whitefire Lead 100", "Smooth, harmonically dense high gain with tight bass and a long, rounded lead sustain."},
+    AmpStudioPreset{"Fliptop Studio Bass 1x15", "Round single-speaker studio bass with a soft transient and a thick, even low-mid sustain."},
+    AmpStudioPreset{"Tower Bass 300", "Big valve bass headroom with strong lows, a firm midrange and gradual power-stage compression."},
+    AmpStudioPreset{"Silver Four 4x10", "Open-back four-speaker clean with a wide attack, lively highs and firm low mids when pushed."},
+    AmpStudioPreset{"Bell Club 1x12", "Compact chime with a lean bottom, clear upper mids and rounded output-stage breakup."},
+    AmpStudioPreset{"Honeybreak 2x12", "Open twin speakers, soft valve sag and a woody crunch that follows the pick."},
+    AmpStudioPreset{"Silver Crown 100", "Clipped upper mids and a chewy attack with more compression than an open non-master-volume stack."},
+    AmpStudioPreset{"River Fifteen 1x15", "Big open 15-inch clean with broad lows and an easy transition into warm breakup."},
+    AmpStudioPreset{"Ribbon Brown 2x12", "Warm twin-speaker valve breakup with smooth treble and a soft, rounded pick transient."},
+    AmpStudioPreset{"Tweed Pocket 1x8", "Tiny single-ended tweed amp with early breakup, soft sag and a narrow open-back speaker bite."},
+    AmpStudioPreset{"Sterling Clean 100", "Broad, high-headroom clean with controlled lows, a glassy top end and hard pick definition."},
+    AmpStudioPreset{"Walnut Express 35", "Quick breakup and clear pick response that becomes bright, harmonically rich crunch as Drive rises."},
+    AmpStudioPreset{"Twin Chime 2x12", "Dense EL84-style chime with chewy mids, crisp treble and an assertive twin-speaker attack."},
+    AmpStudioPreset{"Velvet Stack 100", "Thick multistage overdrive with rounded highs, present mids and a soft attack under heavy gain."},
+    AmpStudioPreset{"Iron Gate 100", "Dry, fast high gain with a compact low end and focused lower mids for tight riffing."},
+    AmpStudioPreset{"Copperfield 120", "Thick, fuzzy vintage crunch with a broad lower-mid push and a softer low end at high Drive."},
+    AmpStudioPreset{"Club Eighteen 1x12", "Small British combo with chewy mids, soft low-end sag and a gradual transition into crunch."},
+    AmpStudioPreset{"Canyon Lead 1x12", "Early cascaded lead sound with rounded clipping, singing mids and a wider low end than later high-gain heads."},
+    AmpStudioPreset{"Contour Lead 1x12", "Tight, layered gain with a strong EQ contour, firm bass after clipping and a controlled top end."},
+    AmpStudioPreset{"Prairie Special 1x12", "Open-back combo with full cleans, soft output-stage compression and warm, rounded overdrive."},
+    AmpStudioPreset{"Razor Stack 100", "Very tight modern gain with a sharp leading edge, dense sustain and bass firm enough for low tunings."},
+    AmpStudioPreset{"High Plains 150", "Large, saturated drive with more low-end weight and power-stage headroom than the smaller rectifier-style head."},
+    AmpStudioPreset{"Tectonic Lead", "Dark high gain with wide low mids, heavy sustain and a less sharp top end for down-tuned guitars."},
+    AmpStudioPreset{"Cutline Eighteen 1x12", "Articulate small combo with a crisp cut, elastic mids and enough headroom for a drive pedal."},
+    AmpStudioPreset{"Turquoise Club 1x12", "Vintage combo voice with a bright clean attack and soft tweed-like compression when driven."},
+    AmpStudioPreset{"Clearwater Reverb Head", "Full, touch-sensitive clean with rounded highs, robust headroom and a smooth edge as Drive rises."},
+    AmpStudioPreset{"Pine Room 1x12", "Dynamic clean and edge-of-breakup with a rounded top, clear mids and soft power-stage compression."},
+    AmpStudioPreset{"Black Lantern 1x12", "Fast, harmonic-rich crunch with a clear top end and controlled bass as the combo saturates."}
+};
+}
